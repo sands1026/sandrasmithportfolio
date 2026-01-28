@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page styling */
+body {
+  font-family: 'Merriweather', Georgia, serif;
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 40px;
+}
+
+body {
+  font-family: 'Merriweather', Georgia, serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  color: #333;
+  padding: 40px;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+header h1 {
+  font-size: 32px;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main layout */
+main {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* Left text */
+.text {
+  width: 50%;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Right photo */
+.photo {
+  width: 50%;
+  text-align: right;
+}
+
+.photo img {
+  max-width: 300px;
+  border-radius: 10px;
+}
+
+.text p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* GRID LAYOUT */
+.clips {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: 60px auto;
+}
+
+/* CARD */
+.clip-card {
+  background: #ffffff; /* clean white card */
+  border-left: 5px solid #6c63ff; /* subtle accent */
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+  color: #333;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.clip-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* IMAGES — THIS IS THE BIG FIX */
+.clip-card img {
+  width: 100%;
+  height: auto;        /* 👈 prevents cropping */
+  display: block;
+  margin-bottom: 16px;
+  border: 3px solid #3a2a1a;
+}
+
+/* HEADLINES */
+.clip-card h2 {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+/* SOURCE */
+.source {
+  font-style: italic;
+  margin-bottom: 16px;
+}
+
+/* BUTTON */
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #6c63ff; /* muted purple */
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 14px;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.button:hover {
+  background: #5952cc; /* darker shade on hover */
+}
+/* CONTACT PAGE */
+.contact {
+  max-width: 700px;
+  margin: 80px auto;
+  padding: 40px;
+  background: #f3efe6;
+  text-align: center;
+}
+
+.contact h2 {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Contact list */
+.contact-info {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-info li {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.contact-info a {
+  color: #b22222;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
